@@ -1,0 +1,10 @@
+# Sources (not loaded by the skill)
+
+- [Prettier: rationale (comments are not reformatted)](https://prettier.io/docs/rationale#comments)
+- [Prettier options: printWidth](https://prettier.io/docs/options#print-width)
+- [typescript-eslint: ban-ts-comment](https://typescript-eslint.io/rules/ban-ts-comment/)
+- [ESLint: disabling rules with inline comments (`-- description`)](https://eslint.org/docs/latest/use/configure/rules#disabling-rules)
+- [Oxlint: inline ignore comments](https://oxc.rs/docs/guide/usage/linter/ignore-comments)
+- [eslint-plugin-vue: comment-directive](https://eslint.vuejs.org/rules/comment-directive.html)
+- [RealHumanEval: LLM users write ~2x more comments](https://arxiv.org/pdf/2404.02806)
+- [Thoughtworks Radar: agent instruction bloat](https://www.thoughtworks.com/en-sg/radar/techniques/agent-instruction-bloat)

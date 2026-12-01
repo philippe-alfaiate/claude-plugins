@@ -11,6 +11,11 @@
       "name": "go-comment-rules",
       "source": "./plugins/go-comment-rules",
       "description": "Rules for writing or editing comments in Go code."
+    },
+    {
+      "name": "ts-vue-comment-rules",
+      "source": "./plugins/ts-vue-comment-rules",
+      "description": "Rules for writing or editing comments in TypeScript and Vue code."
     }
   ]
 }
